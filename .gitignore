@@ -1,0 +1,22 @@
+# Секреты
+.env
+.env.*
+!.env.example
+
+# Terraform
+*.tfstate
+*.tfstate.backup
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+terraform.tfvars
+**/backend_outputs.json
+**/infra_outputs.json
+**/control_outputs.json
+*.tfplan
+crash.log
+
+# Ansible
+ansible/inventory/hosts.ini
+ansible/inventory/hosts_control.ini
+*.retry
